@@ -10,9 +10,10 @@
 	</PropertyGroup>
 
 	<ItemGroup>
-		<PackageReference Include="GlobalRoam.Build.Fallout" Version="1.2611.19" />
+		<PackageReference Include="GlobalRoam.Build.Fallout" Version="1.2612.26" />
 		<PackageDownload Include="GitVersion.Tool" Version="[6.7.0]" />
 		<PackageDownload Include="sign" Version="[0.9.1-beta.26179.1]" />
+		<PackageDownload Include="CycloneDX" Version="[6.3.2]" />
 	</ItemGroup>
 
 </Project>

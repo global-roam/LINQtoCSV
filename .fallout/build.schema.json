@@ -29,6 +29,7 @@
         "Pack",
         "PrintVersions",
         "Push",
+        "Sbom",
         "SetPipelineBuildNumber",
         "SignAssemblies",
         "SignPackage",
